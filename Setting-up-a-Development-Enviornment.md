@@ -1,6 +1,7 @@
 Birds eye view of steps:
 * Fork the project
-* clone a local copy of your repository (clone git@github.com:YOUR_USERNAME/YOUR_FORK.git
+* clone a local copy of your repository 
+```clone git@github.com:YOUR_USERNAME/YOUR_FORK.git```
 * Createa Google OAUT 2.0 ID and enter credentials in production.ini and development.ini
 
 ![Example OAuth](http://i.imgur.com/2VsMYWA.png)
