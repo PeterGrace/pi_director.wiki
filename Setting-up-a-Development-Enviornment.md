@@ -8,4 +8,6 @@ Birds eye view of steps:
 * pserve development
 * Navigate to http://your-server:port/api/v1/authorize/your-email@gmail.com
 example: http://127.0.0.1:6543/api/v1/authorize/your-email.com
+
+
 ???) Profit
