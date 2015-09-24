@@ -13,5 +13,3 @@ Birds eye view of steps:
 * Navigate to http://127.0.0.1:6543
 
 ???) Profit
-
-Setting up a Pi
